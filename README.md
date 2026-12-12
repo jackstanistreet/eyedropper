@@ -18,11 +18,15 @@ A tiny menu bar colour picker for macOS. Press a shortcut, click anywhere on scr
 
 ## Install
 
+**Easiest:** download [Eyedropper.dmg](https://github.com/jackstanistreet/eyedropper/releases/latest/download/Eyedropper.dmg) and follow "Install from the DMG" below.
+
+**From source:**
+
 1. Download this repository (green **Code** button → **Download ZIP**) and unzip it.
 2. Open Terminal in that folder and run:
 
    ```bash
-   ./build.sh
+   bash build.sh
    ```
 
    This builds `Eyedropper.app` into `~/Applications`.
@@ -45,7 +49,7 @@ You only need to do this once.
 ## Make the DMG
 
 ```bash
-./make-dmg.sh
+bash make-dmg.sh
 ```
 
 This creates `Eyedropper.dmg` (about 1.5 MB) in this folder. To share it, attach it to a GitHub release (**Releases → Draft a new release**) or send the file directly.
@@ -78,7 +82,7 @@ launchctl bootout gui/$(id -u)/local.eyedropper; rm ~/Library/LaunchAgents/local
 
 ## Change the shortcut
 
-Edit the `KEY` and `MODS` line near the top of `eyedropper.js`. The comments there list the key codes and modifier values. Then run `./build.sh` again, and quit and reopen the app.
+Edit the `KEY` and `MODS` line near the top of `eyedropper.js`. The comments there list the key codes and modifier values. Then run `bash build.sh` again, and quit and reopen the app.
 
 ## How it works
 

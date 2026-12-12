@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 STAGE="$(mktemp -d)"
-./build.sh "$STAGE"
+bash build.sh "$STAGE"
 ln -s /Applications "$STAGE/Applications"
 rm -f Eyedropper.dmg
 hdiutil create -volname Eyedropper -srcfolder "$STAGE" -ov -format UDZO Eyedropper.dmg >/dev/null
